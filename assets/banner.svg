@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Jiho Park — Backend and AI">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1120"/>
+      <stop offset="1" stop-color="#141E33"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="0.5" stop-color="#818CF8"/>
+      <stop offset="1" stop-color="#C084FC"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0v40" fill="none" stroke="#FFFFFF" stroke-opacity="0.035"/>
+    </pattern>
+    <clipPath id="clip"><rect width="1200" height="320" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+    <g fill="none" stroke="url(#accent)" stroke-linecap="round">
+      <path d="M610 232C726 232 742 96 858 96s132 136 248 136" stroke-width="2.5" stroke-opacity="0.95"/>
+      <path d="M610 258C726 258 742 122 858 122s132 136 248 136" stroke-width="2" stroke-opacity="0.5"/>
+      <path d="M610 284C726 284 742 148 858 148s132 136 248 136" stroke-width="1.5" stroke-opacity="0.25"/>
+    </g>
+    <circle cx="858" cy="96" r="5" fill="#E0F2FE"/>
+    <g font-family="'Segoe UI',Inter,system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif">
+      <text x="72" y="92" fill="#22D3EE" font-size="15" font-weight="600" letter-spacing="5">/// BUCHEO</text>
+      <text x="70" y="178" fill="#F8FAFC" font-size="68" font-weight="700" letter-spacing="-1">Jiho Park</text>
+      <rect x="72" y="202" width="56" height="3" rx="1.5" fill="url(#accent)"/>
+      <text x="72" y="243" fill="#94A3B8" font-size="21">Backend · AI — from API design to model serving</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="18" fill="none" stroke="#FFFFFF" stroke-opacity="0.08"/>
+</svg>
