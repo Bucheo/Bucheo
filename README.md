@@ -8,7 +8,7 @@
 <tr>
 <td width="50%" valign="top">
 
-#### Project NOOS &nbsp;👑 팀장
+#### Project NOOS &nbsp;팀원
 
 뇌파로 집중·이완 상태를 읽어 음악과 조명을 자동으로 조절하는 캡스톤 프로젝트. Muse S Athena를 Web Bluetooth로 연결하고 Jetson·ESP32로 LED와 스피커까지 묶었습니다. 웹 백엔드, 모델 학습, 관리자 페이지를 담당했습니다.
 
@@ -32,7 +32,7 @@
 <tr>
 <td width="50%" valign="top">
 
-#### RAG DataSheet ChatBot &nbsp;팀원
+#### RAG DataSheet ChatBot &nbsp;👑 팀장
 
 부품 데이터시트 PDF를 벡터 DB에 적재하고, 자연어로 물으면 근거 문서와 함께 답하는 챗봇. 시스템 아키텍처 설계와 UI, 모듈 통합을 맡았습니다.
 
