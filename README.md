@@ -2,12 +2,6 @@
 
 정보통신공학과에서 백엔드와 AI를 함께 다룹니다. API 설계부터 모델 학습·서빙, 하드웨어 연동까지 하나의 흐름으로 만드는 일을 좋아합니다.
 
-### Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
 ### Tech Stack
 
 <div align="center">
@@ -25,6 +19,12 @@
 <img src="https://skillicons.dev/icons?i=python,fastapi,pytorch,opencv,docker,githubactions,git,linux&theme=dark" alt="Python, FastAPI, PyTorch, OpenCV, Docker, GitHub Actions, Git, Linux" />
 
 </div>
+
+### Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
 
 #### Project NOOS &nbsp;팀원
 
