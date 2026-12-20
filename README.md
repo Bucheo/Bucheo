@@ -8,6 +8,24 @@
 <tr>
 <td width="50%" valign="top">
 
+### Tech Stack
+
+<div align="center">
+
+**Backend & Database**
+
+<img src="https://skillicons.dev/icons?i=java,spring,maven,nodejs,mysql,postgres&theme=dark" alt="Java, Spring, Maven, Node.js, MySQL, PostgreSQL" />
+
+**Frontend & Mobile**
+
+<img src="https://skillicons.dev/icons?i=react,ts,js,nextjs,tailwind,vite,figma&theme=dark" alt="React, TypeScript, JavaScript, Next.js, Tailwind, Vite, Figma" />
+
+**AI & DevOps**
+
+<img src="https://skillicons.dev/icons?i=python,fastapi,pytorch,opencv,docker,githubactions,git,linux&theme=dark" alt="Python, FastAPI, PyTorch, OpenCV, Docker, GitHub Actions, Git, Linux" />
+
+</div>
+
 #### Project NOOS &nbsp;팀원
 
 뇌파로 집중·이완 상태를 읽어 음악과 조명을 자동으로 조절하는 캡스톤 프로젝트. Muse S Athena를 Web Bluetooth로 연결하고 Jetson·ESP32로 LED와 스피커까지 묶었습니다. 웹 백엔드, 모델 학습, 관리자 페이지를 담당했습니다.
@@ -54,24 +72,6 @@
 </td>
 </tr>
 </table>
-
-### Tech Stack
-
-<div align="center">
-
-**Backend & Database**
-
-<img src="https://skillicons.dev/icons?i=java,spring,maven,nodejs,mysql,postgres&theme=dark" alt="Java, Spring, Maven, Node.js, MySQL, PostgreSQL" />
-
-**Frontend & Mobile**
-
-<img src="https://skillicons.dev/icons?i=react,ts,js,nextjs,tailwind,vite,figma&theme=dark" alt="React, TypeScript, JavaScript, Next.js, Tailwind, Vite, Figma" />
-
-**AI & DevOps**
-
-<img src="https://skillicons.dev/icons?i=python,fastapi,pytorch,opencv,docker,githubactions,git,linux&theme=dark" alt="Python, FastAPI, PyTorch, OpenCV, Docker, GitHub Actions, Git, Linux" />
-
-</div>
 
 ### Contributions
 
