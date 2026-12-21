@@ -8,21 +8,45 @@
 
 **Backend & Database**
 
-<img src="https://skillicons.dev/icons?i=java,spring,maven,nodejs,mysql,postgres&theme=dark" alt="Java, Spring, Maven, Node.js, MySQL, PostgreSQL" />
-
-<sub>Java · Spring · Maven · Node.js · MySQL · PostgreSQL</sub>
+<table>
+<tr>
+<td align="center" width="90"><img src="https://skillicons.dev/icons?i=java&theme=dark" width="45" height="45" alt="Java" /><br /><sub>Java</sub></td>
+<td align="center" width="90"><img src="https://skillicons.dev/icons?i=spring&theme=dark" width="45" height="45" alt="Spring" /><br /><sub>Spring</sub></td>
+<td align="center" width="90"><img src="https://skillicons.dev/icons?i=maven&theme=dark" width="45" height="45" alt="Maven" /><br /><sub>Maven</sub></td>
+<td align="center" width="90"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="45" height="45" alt="Node.js" /><br /><sub>Node.js</sub></td>
+<td align="center" width="90"><img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="45" height="45" alt="MySQL" /><br /><sub>MySQL</sub></td>
+<td align="center" width="90"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="45" height="45" alt="PostgreSQL" /><br /><sub>PostgreSQL</sub></td>
+</tr>
+</table>
 
 **Frontend & Mobile**
 
-<img src="https://skillicons.dev/icons?i=react,ts,js,nextjs,tailwind,vite,figma&theme=dark" alt="React, TypeScript, JavaScript, Next.js, Tailwind, Vite, Figma" />
-
-<sub>React · TypeScript · JavaScript · Next.js · Tailwind CSS · Vite · Figma</sub>
+<table>
+<tr>
+<td align="center" width="90"><img src="https://skillicons.dev/icons?i=react&theme=dark" width="45" height="45" alt="React" /><br /><sub>React</sub></td>
+<td align="center" width="90"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="45" height="45" alt="TypeScript" /><br /><sub>TypeScript</sub></td>
+<td align="center" width="90"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="45" height="45" alt="JavaScript" /><br /><sub>JavaScript</sub></td>
+<td align="center" width="90"><img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="45" height="45" alt="Next.js" /><br /><sub>Next.js</sub></td>
+<td align="center" width="90"><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="45" height="45" alt="Tailwind" /><br /><sub>Tailwind</sub></td>
+<td align="center" width="90"><img src="https://skillicons.dev/icons?i=vite&theme=dark" width="45" height="45" alt="Vite" /><br /><sub>Vite</sub></td>
+<td align="center" width="90"><img src="https://skillicons.dev/icons?i=figma&theme=dark" width="45" height="45" alt="Figma" /><br /><sub>Figma</sub></td>
+</tr>
+</table>
 
 **AI & DevOps**
 
-<img src="https://skillicons.dev/icons?i=python,fastapi,pytorch,opencv,docker,githubactions,git,linux&theme=dark" alt="Python, FastAPI, PyTorch, OpenCV, Docker, GitHub Actions, Git, Linux" />
-
-<sub>Python · FastAPI · PyTorch · OpenCV · Docker · GitHub Actions · Git · Linux</sub>
+<table>
+<tr>
+<td align="center" width="90"><img src="https://skillicons.dev/icons?i=python&theme=dark" width="45" height="45" alt="Python" /><br /><sub>Python</sub></td>
+<td align="center" width="90"><img src="https://skillicons.dev/icons?i=fastapi&theme=dark" width="45" height="45" alt="FastAPI" /><br /><sub>FastAPI</sub></td>
+<td align="center" width="90"><img src="https://skillicons.dev/icons?i=pytorch&theme=dark" width="45" height="45" alt="PyTorch" /><br /><sub>PyTorch</sub></td>
+<td align="center" width="90"><img src="https://skillicons.dev/icons?i=opencv&theme=dark" width="45" height="45" alt="OpenCV" /><br /><sub>OpenCV</sub></td>
+<td align="center" width="90"><img src="https://skillicons.dev/icons?i=docker&theme=dark" width="45" height="45" alt="Docker" /><br /><sub>Docker</sub></td>
+<td align="center" width="90"><img src="https://skillicons.dev/icons?i=githubactions&theme=dark" width="45" height="45" alt="GitHub Actions" /><br /><sub>GitHub Actions</sub></td>
+<td align="center" width="90"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="45" height="45" alt="Git" /><br /><sub>Git</sub></td>
+<td align="center" width="90"><img src="https://skillicons.dev/icons?i=linux&theme=dark" width="45" height="45" alt="Linux" /><br /><sub>Linux</sub></td>
+</tr>
+</table>
 
 </div>
 
