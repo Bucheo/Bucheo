@@ -10,13 +10,19 @@
 
 <img src="https://skillicons.dev/icons?i=java,spring,maven,nodejs,mysql,postgres&theme=dark" alt="Java, Spring, Maven, Node.js, MySQL, PostgreSQL" />
 
+<sub>Java · Spring · Maven · Node.js · MySQL · PostgreSQL</sub>
+
 **Frontend & Mobile**
 
 <img src="https://skillicons.dev/icons?i=react,ts,js,nextjs,tailwind,vite,figma&theme=dark" alt="React, TypeScript, JavaScript, Next.js, Tailwind, Vite, Figma" />
 
+<sub>React · TypeScript · JavaScript · Next.js · Tailwind CSS · Vite · Figma</sub>
+
 **AI & DevOps**
 
 <img src="https://skillicons.dev/icons?i=python,fastapi,pytorch,opencv,docker,githubactions,git,linux&theme=dark" alt="Python, FastAPI, PyTorch, OpenCV, Docker, GitHub Actions, Git, Linux" />
+
+<sub>Python · FastAPI · PyTorch · OpenCV · Docker · GitHub Actions · Git · Linux</sub>
 
 </div>
 
